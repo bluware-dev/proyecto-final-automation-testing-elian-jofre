@@ -1,0 +1,23 @@
+[
+	{
+		"caso": "inicio de sesión exitoso",
+		"usuario": "standard_user",
+		"clave": "secret_sauce",
+		"exito_esperado": true,
+		"mensaje_esperado": ""
+	},
+	{
+		"caso": "usuario inválido",
+		"usuario": "usuario_invalido",
+		"clave": "secret_sauce",
+		"exito_esperado": false,
+		"mensaje_esperado": "Epic sadface: Username and password do not match any user in this service"
+	},
+	{
+		"caso": "clave inválida",
+		"usuario": "standard_user",
+		"clave": "clave_invalida",
+		"exito_esperado": false,
+		"mensaje_esperado": "Epic sadface: Username and password do not match any user in this service"
+	}
+]
