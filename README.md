@@ -16,7 +16,7 @@ Utiliza **SauceDemo** para las pruebas de interfaz y **JSONPlaceholder** para la
 ## Estructura
 
 ```text
-.
+proyecto-final-automation-testing-elian-jofre/
 ├── data/           # Datos externos de prueba
 ├── src/
 │   ├── pages/      # Page Objects
@@ -81,3 +81,17 @@ La ejecución genera:
 - **Capturas de fallos UI:** `capturas/`
 
 El reporte muestra los resultados, la duración y los registros de cada prueba. Ante un fallo UI, se guarda una captura y se adjunta al reporte.
+
+## Integración Continua (CI/CD)
+
+El proyecto usa **GitHub Actions** para ejecutar automáticamente las pruebas ante cada `push` a la rama `main`.
+
+El workflow realiza los siguientes pasos:
+
+- Obtiene el código del repositorio.
+- Configura Python.
+- Instala las dependencias.
+- Ejecuta las pruebas automatizadas.
+- Almacena el reporte HTML y los logs como artifacts de la ejecución.
+
+Los resultados pueden consultarse desde la pestaña **Actions** del repositorio en GitHub.
